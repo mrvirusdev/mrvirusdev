@@ -1,102 +1,96 @@
-<h1 align="center">
+<div align="center">
+
+  <!-- Typing SVG Header -->
+  <a href="https://github.com/mrvirusdev">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2200&pause=600&color=00BFFF&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Mohamad+Mostafa!;Full-Stack+Developer+%26+DevOps;Cloud+%26+Backend+Builder;Always+Shipping+%26+Learning"
+      alt="Mohamad Mostafa Typing Banner"
+    />
+  </a>
+
+  <br />
+
+  <!-- Quick Badges -->
+  <a href="https://github.com/mrvirusdev">
+    <img src="https://img.shields.io/badge/GitHub-mrvirusdev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
+  </a>
+  <a href="https://medal-labs.com">
+    <img src="https://img.shields.io/badge/Founder-Medal%20Labs-00BFFF?style=for-the-badge" alt="Medal Labs Badge" />
+  </a>
+
+</div>
+
+---
+
+## About Me
+
+Hey there! I'm **Mohamad Mostafa**, a **Full-Stack Developer** and infrastructure builder focused on clean architecture, backend APIs, automation, and reliable cloud deployments.
+
+* Founder & CEO of **[Medal Labs](https://medal-labs.com)**
+* Building web apps, APIs, bots, and self-hosted systems
+* Working daily with Linux servers, reverse proxies, containers, and modern web stacks
+
+---
+
+## Skills & Technologies
+
+<div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2000&pause=500&color=00BFFF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Mohamad+Mostafa!;Cyber+Security+Specialist+%F0%9F%94%91;Full-Stack+Developer+%F0%9F%92%BB;Tech+Enthusiast+%F0%9F%94%A5;Always+Learning+and+Building+%F0%9F%9A%80"
-    alt="Typing SVG"
+    src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,express,mongodb,python,redis,docker,linux,bash,git,github,nginx,vscode&perline=9"
+    alt="Skills and Technologies"
   />
-</h1>
-
----
-
-<div align="center">
-
-## 🌐 About Me
-
-Hey there! I'm **Mohamad Mostafa** 👋
-
-**Founder of [@Medal Team](https://github.com/MedalTeam)**
-
-I'm a **Full-Stack Developer** crafting scalable, high-performance web applications using modern tools and best practices.
-
-I love turning ideas into real products that users enjoy using.
-
-I build secure, scalable, and efficient systems — from cloud-based APIs to reactive UIs.
-
-Constantly exploring new stacks, automations, and DevOps workflows ⚙️.
-
 </div>
 
 ---
 
+## GitHub Analytics
+
 <div align="center">
+  <img
+    height="180em"
+    src="https://github-stats-extended.vercel.app/api?username=mrvirusdev&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866"
+    alt="GitHub Stats"
+  />
+  <img
+    height="180em"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrvirusdev&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866"
+    alt="Top Languages"
+  />
 
-## 🧠 Skills & Technologies
+  <br /><br />
 
-<img
-  src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,express,mongodb,python,django,fastapi,java,c,cs,redis,docker,linux,bash,git,github,nginx,aws,vscode&perline=9"
-  alt="Tech Stack"
-/>
-
+  <img
+    src="https://streak-stats.demolab.com/?user=mrvirusdev&theme=react&hide_border=true&background=1F222E&stroke=F85D7F&ring=F8D866&fire=F8D86F&currStreakLabel=F8D866"
+    alt="GitHub Streak Stats"
+  />
 </div>
 
 ---
 
+## Activity Graph
+
 <div align="center">
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> **GitHub Analytics**
-
-<br>
-
-<img
-  height="180em"
-  src="https://github-readme-stats.vercel.app/api?username=mrvirusdev&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866"?t=1789511564
-  alt="GitHub Stats"
-/>
-
-<img
-  height="180em"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrvirusdev&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866"?t=1789511564
-  alt="Top Languages"
-/>
-
-<br><br>
-
-<img
-  src="https://streak-stats.demolab.com/?user=mrvirusdev&theme=react&hide_border=true&background=1F222E&stroke=F85D7F&ring=F8D866&fire=F85D7F&currStreakLabel=F8D866"
-  alt="GitHub Streak Stats"
-/>
-
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mrvirusdev&custom_title=Mohamad%20GitHub%20Activity%20Graph&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&area_color=FFFFFF&area=true&hide_border=true"
+    alt="Mohamad GitHub Activity Graph"
+  />
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"> **Activity Graph**
+## Profile Views & Footer
 
 <div align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=mrvirusdev&style=for-the-badge&color=brightgreen"
+    alt="Profile Views"
+  />
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=mrvirusdev&custom_title=Mohamad%20GitHub%20Activity%20Graph&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&area_color=FFFFFF&area=true&hide_border=true"?t=1789511564
-  alt="Mohamad GitHub Activity Graph"
-/>
+  <br /><br />
 
-</div>
+  <h3>Thanks for stopping by!</h3>
 
----
-
-<div align="center">
-
-<img
-  src="https://komarev.com/ghpvc/?username=mrvirusdev&style=for-the-badge&color=brightgreen"
-  alt="Profile Views"
-/>
-
-<br><br>
-
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> **Thanks for visiting!**
-
-<br>
-
-<!--LAST_UPDATED-->
-Last updated: 2026-09-16 01:31 UTC
-<!--END_LAST_UPDATED-->
-
+  <!--LAST_UPDATED-->
+  <sub>Last updated: 2026-12-11</sub>
+  <!--END_LAST_UPDATED-->
 </div>
